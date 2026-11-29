@@ -309211,17 +309211,268 @@
         "Ancient Tea Set"
       ],
       "date": "2026-11-29"
+    },
+    {
+      "seed": "IVQ9XN2F1F86",
+      "floor": 54,
+      "score": 688,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Spire Shield",
+      "won": false,
+      "bosses": [
+        "Slime Boss"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Pure Water",
+        "Molten Egg",
+        "Letter Opener",
+        "Ectoplasm",
+        "Anchor",
+        "Blue Candle",
+        "Black Star",
+        "Tungsten Rod"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "FV4W5CI788E",
+      "floor": 55,
+      "score": 731,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Ink Bottle",
+        "Fossilized Helix",
+        "Singing Bowl",
+        "Turnip",
+        "Philosopher's Stone",
+        "White Beast Statue",
+        "Pen Nib",
+        "Meal Ticket",
+        "Sacred Bark",
+        "Du-Vu Doll",
+        "Kunai",
+        "Pear",
+        "Vajra"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "VABWTIN6VBLF",
+      "floor": 41,
+      "score": 509,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Writhing Mass",
+      "won": false,
+      "bosses": [
+        "Slime Boss"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Pure Water",
+        "Shuriken",
+        "Tiny Chest",
+        "Pen Nib",
+        "Lantern",
+        "Cursed Key",
+        "Centennial Puzzle",
+        "Dream Catcher",
+        "Sozu",
+        "Mercury Hourglass"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "QMSP6Y5URFFF",
+      "floor": 55,
+      "score": 668,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Pantograph",
+        "Whetstone",
+        "Ectoplasm",
+        "Vajra",
+        "Ancient Tea Set",
+        "Anchor",
+        "Sozu",
+        "Bronze Scales",
+        "Red Mask",
+        "Kunai",
+        "Mango",
+        "Ink Bottle"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "7P7Z0IPKKMN7",
+      "floor": 51,
+      "score": 723,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Spike Slime (M)"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Pure Water",
+        "Bronze Scales",
+        "Teardrop Locket",
+        "Cursed Key",
+        "Regal Pillow",
+        "Ancient Tea Set",
+        "Bag of Marbles",
+        "Philosopher's Stone",
+        "Darkstone Periapt",
+        "Pen Nib",
+        "Red Mask"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "T9Y33Y2SMS1F",
+      "floor": 55,
+      "score": 731,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "Slime Boss"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Ink Bottle",
+        "Blue Candle",
+        "Meal Ticket",
+        "Regal Pillow",
+        "Philosopher's Stone",
+        "Vajra",
+        "Bottled Lightning",
+        "White Beast Statue",
+        "Oddly Smooth Stone",
+        "Fusion Hammer",
+        "Calipers",
+        "Damaru",
+        "Anchor"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "V2TKHGYJ2AKA",
+      "floor": 16,
+      "score": 96,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "The Guardian",
+      "won": false,
+      "bosses": [
+        "Elites:  Relics: Pure Water"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Ancient Tea Set"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "2823652HFFKT",
+      "floor": 50,
+      "score": 545,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Deca",
+      "won": false,
+      "bosses": [
+        "Spike Slime (L)"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Frozen Egg",
+        "Damaru",
+        "White Beast Statue",
+        "Ornamental Fan",
+        "Snecko Eye",
+        "Girya",
+        "Tungsten Rod",
+        "Gremlin Horn",
+        "Bottled Tornado",
+        "Calling Bell",
+        "Bronze Scales",
+        "Letter Opener",
+        "Ice Cream",
+        "Calipers"
+      ],
+      "date": "2026-11-29"
+    },
+    {
+      "seed": "14KVQ1RVBT87V",
+      "floor": 51,
+      "score": 689,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Bloody Idol",
+        "Kunai",
+        "Cursed Key",
+        "Shuriken",
+        "Damaru",
+        "Sozu",
+        "Membership Card",
+        "Ginger",
+        "Red Mask",
+        "Whetstone"
+      ],
+      "date": "2026-11-29"
     }
   ],
   "stats": {
-    "total_runs": 12713,
+    "total_runs": 12722,
     "by_strategy": {
       "OBSERVANT_HEARTSLAYER": {
-        "runs": 5354,
-        "wins": 1548,
+        "runs": 5363,
+        "wins": 1550,
         "win_rate": 28.9,
         "avg_floor": 43.1,
-        "avg_score": 514.2
+        "avg_score": 514.4
       },
       "REQUESTED_STRIKE": {
         "runs": 437,
