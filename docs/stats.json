@@ -312129,17 +312129,446 @@
         "Ornamental Fan"
       ],
       "date": "2026-12-07"
+    },
+    {
+      "seed": "2LQ8CC1X0DL3",
+      "floor": 51,
+      "score": 733,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Neow's Lament",
+        "Shovel",
+        "Toy Ornithopter",
+        "Teardrop Locket",
+        "Old Coin",
+        "Slaver's Collar",
+        "Blue Candle",
+        "The Boot",
+        "Potion Belt",
+        "Violet Lotus"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "seed": "KHV0M7N0TVDP",
+      "floor": 33,
+      "score": 270,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "The Champ",
+      "won": false,
+      "bosses": [
+        "Spike Slime (M) Elites: Sentry Relics: Pure Water"
+      ],
+      "elites": [
+        "Sentry Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Bird-Faced Urn",
+        "Gremlin Horn",
+        "Pantograph",
+        "Runic Pyramid",
+        "Pen Nib",
+        "Duality"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "RMK9SAHK1VIZ",
+      "floor": 18,
+      "score": 152,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Spheric Guardian",
+      "won": false,
+      "bosses": [
+        "Spike Slime (L) Elites:  Relics: Coffee Dripper"
+      ],
+      "elites": [
+        "Relics: Coffee Dripper"
+      ],
+      "relics": [
+        "Coffee Dripper",
+        "Toxic Egg",
+        "Ink Bottle",
+        "Ectoplasm"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "FJZVS6EYN1EY",
+      "floor": 51,
+      "score": 782,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Velvet Choker",
+        "The Courier",
+        "Orichalcum",
+        "Bag of Preparation",
+        "Juzu Bracelet",
+        "Pear",
+        "Astrolabe",
+        "Lizard Tail",
+        "Cursed Key",
+        "Peace Pipe",
+        "Duality",
+        "Membership Card",
+        "Lantern"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "P4GUJRQ66382",
+      "floor": 50,
+      "score": 483,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Time Eater",
+      "won": false,
+      "bosses": [
+        "Spike Slime (M)"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Meal Ticket",
+        "Damaru",
+        "Whetstone",
+        "Akabeko",
+        "Snecko Eye",
+        "Mummified Hand",
+        "Omamori",
+        "Lantern",
+        "Warped Tongs",
+        "Empty Cage",
+        "Centennial Puzzle",
+        "Thread and Needle",
+        "Membership Card"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "9SAWSQKZKN9Z",
+      "floor": 50,
+      "score": 464,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Deca",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Pure Water",
+        "Art of War",
+        "Kunai",
+        "Matryoshka",
+        "Eternal Feather",
+        "Odd Mushroom",
+        "Violet Lotus",
+        "Pen Nib",
+        "Mango",
+        "Gremlin Horn",
+        "Membership Card",
+        "Sozu",
+        "Damaru",
+        "Whetstone"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "1G8BYJSGNZ5D",
+      "floor": 51,
+      "score": 669,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Giant Head Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Ceramic Fish",
+        "Sozu",
+        "Pocketwatch",
+        "Shuriken",
+        "Damaru",
+        "Vajra",
+        "Empty Cage",
+        "Bronze Scales",
+        "Pantograph",
+        "Strawberry"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "IWSG276B035E",
+      "floor": 33,
+      "score": 278,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Torch Head",
+      "won": false,
+      "bosses": [
+        "The Guardian Elites: Gremlin Nob Relics: Pure Water"
+      ],
+      "elites": [
+        "Gremlin Nob Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Meal Ticket",
+        "Regal Pillow",
+        "Violet Lotus",
+        "Gambling Chip",
+        "Meat on the Bone"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "5SG8BQTC0TAC",
+      "floor": 41,
+      "score": 447,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Darkling",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Pure Water",
+        "Mummified Hand",
+        "Singing Bowl",
+        "Ornamental Fan",
+        "Astrolabe",
+        "Ink Bottle",
+        "Philosopher's Stone"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "HH7RI5TGXJYM",
+      "floor": 51,
+      "score": 822,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Lagavulin Relics: Black Star"
+      ],
+      "relics": [
+        "Black Star",
+        "Maw Bank",
+        "Pocketwatch",
+        "Bag of Marbles",
+        "Violet Lotus",
+        "Lantern",
+        "Bag of Preparation",
+        "Fusion Hammer",
+        "Damaru",
+        "Thread and Needle"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "FMSY2Q2K89IZ",
+      "floor": 51,
+      "score": 780,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Mummified Hand",
+        "War Paint",
+        "Bag of Preparation",
+        "Philosopher's Stone",
+        "Warped Tongs",
+        "Tiny Chest",
+        "Regal Pillow",
+        "Slaver's Collar",
+        "The Courier",
+        "Meat on the Bone",
+        "Meal Ticket"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "PU8FB9TITM57",
+      "floor": 25,
+      "score": 271,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Shield Gremlin",
+      "won": false,
+      "bosses": [
+        "Spike Slime (L) Elites: Lagavulin"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Runic Dome",
+        "Ink Bottle",
+        "Sundial",
+        "Regal Pillow",
+        "Calling Bell",
+        "Smiling Mask",
+        "Darkstone Periapt",
+        "Unceasing Top"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "5K6JR8YVAEV1",
+      "floor": 50,
+      "score": 478,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Deca",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Coffee Dripper",
+        "Gambling Chip",
+        "Tungsten Rod",
+        "Meal Ticket",
+        "Ectoplasm",
+        "Toxic Egg",
+        "Smiling Mask",
+        "Violet Lotus",
+        "Pocketwatch"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "C673XIKRP7P6",
+      "floor": 51,
+      "score": 796,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Slime Boss"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Bottled Tornado",
+        "Preserved Insect",
+        "Slaver's Collar",
+        "Pen Nib",
+        "White Beast Statue",
+        "Fossilized Helix",
+        "Snecko Eye",
+        "Vajra"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "3F5CTR6V01Q8",
+      "floor": 55,
+      "score": 700,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Neow's Lament",
+        "Matryoshka",
+        "Mummified Hand",
+        "Oddly Smooth Stone",
+        "Slaver's Collar",
+        "Bag of Preparation",
+        "Bottled Tornado",
+        "Vajra",
+        "Question Card",
+        "Mutagenic Strength",
+        "Cursed Key",
+        "Red Mask"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "seed": "U7ZYDR53X270",
+      "floor": 51,
+      "score": 647,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Spike Slime (M)"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Frozen Egg",
+        "Toxic Egg",
+        "Violet Lotus",
+        "Red Mask",
+        "Thread and Needle",
+        "Blue Candle",
+        "Astrolabe",
+        "Bottled Lightning"
+      ],
+      "date": "2026-12-08"
     }
   ],
   "stats": {
-    "total_runs": 12821,
+    "total_runs": 12837,
     "by_strategy": {
       "OBSERVANT_HEARTSLAYER": {
-        "runs": 5462,
-        "wins": 1576,
+        "runs": 5478,
+        "wins": 1583,
         "win_rate": 28.9,
         "avg_floor": 43.1,
-        "avg_score": 514.0
+        "avg_score": 514.1
       },
       "REQUESTED_STRIKE": {
         "runs": 437,
