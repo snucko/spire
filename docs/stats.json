@@ -314613,15 +314613,223 @@
         "Happy Flower"
       ],
       "date": "2026-12-11"
+    },
+    {
+      "seed": "EPR62S6LQL0N",
+      "floor": 19,
+      "score": 161,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Spheric Guardian",
+      "won": false,
+      "bosses": [
+        "The Guardian Elites:  Relics: Pure Water"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Anchor",
+        "Preserved Insect",
+        "Sundial",
+        "Philosopher's Stone"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "seed": "XSUPH86KN984",
+      "floor": 38,
+      "score": 399,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Writhing Mass",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Sentry Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Toy Ornithopter",
+        "Vajra",
+        "Art of War",
+        "Ancient Tea Set",
+        "Golden Idol",
+        "Strawberry",
+        "Calling Bell",
+        "Lantern",
+        "Kunai",
+        "Gambling Chip",
+        "Anchor",
+        "Molten Egg",
+        "Cursed Key",
+        "Ginger"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "NJ9B8K64S3TW",
+      "floor": 16,
+      "score": 94,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Hexaghost",
+      "won": false,
+      "bosses": [
+        "Elites:  Relics: Pure Water"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Golden Idol",
+        "Meal Ticket",
+        "Letter Opener"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "MJY7ZPK13ZRA",
+      "floor": 33,
+      "score": 319,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Orb",
+      "won": false,
+      "bosses": [
+        "Spike Slime (M) Elites: Gremlin Nob"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Damaru",
+        "Strawberry",
+        "Bag of Marbles",
+        "Snecko Eye",
+        "Blue Candle",
+        "Pen Nib",
+        "Mutagenic Strength"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "F72M8GFWVXBZ",
+      "floor": 55,
+      "score": 650,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Strawberry",
+        "Bag of Preparation",
+        "Sozu",
+        "Frozen Egg",
+        "Runic Pyramid",
+        "Red Mask",
+        "Stone Calendar",
+        "Prayer Wheel",
+        "Pen Nib",
+        "Oddly Smooth Stone"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "IBITRL2ANMJ",
+      "floor": 51,
+      "score": 657,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Sentry Relics: Holy Water"
+      ],
+      "relics": [
+        "Holy Water",
+        "Oddly Smooth Stone",
+        "Regal Pillow",
+        "Ornamental Fan",
+        "Cursed Key",
+        "Pen Nib"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "NT0TXE9RV292",
+      "floor": 55,
+      "score": 727,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Pure Water",
+        "Shuriken",
+        "Du-Vu Doll",
+        "Old Coin",
+        "Tiny Chest",
+        "Sozu",
+        "Strawberry",
+        "Red Mask",
+        "Lantern",
+        "Snecko Eye",
+        "Potion Belt",
+        "Membership Card",
+        "Frozen Egg",
+        "Sundial"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "seed": "LGT7HI3BPBUF",
+      "floor": 54,
+      "score": 701,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Spire Shield",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Wing Boots",
+        "Nunchaku",
+        "Unceasing Top",
+        "Dream Catcher",
+        "Snecko Eye",
+        "Strawberry",
+        "Fusion Hammer",
+        "Fossilized Helix"
+      ],
+      "date": "2026-12-12"
     }
   ],
   "stats": {
-    "total_runs": 12914,
+    "total_runs": 12922,
     "by_strategy": {
       "OBSERVANT_HEARTSLAYER": {
-        "runs": 5555,
-        "wins": 1598,
-        "win_rate": 28.8,
+        "runs": 5563,
+        "wins": 1599,
+        "win_rate": 28.7,
         "avg_floor": 43.1,
         "avg_score": 513.8
       },
