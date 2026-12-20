@@ -315468,17 +315468,188 @@
         "Ice Cream"
       ],
       "date": "2026-12-12"
+    },
+    {
+      "seed": "GGRE2SZEY1CQ",
+      "floor": 51,
+      "score": 819,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Pure Water",
+        "Smiling Mask",
+        "Pocketwatch",
+        "Golden Idol",
+        "Old Coin",
+        "Meat on the Bone",
+        "Letter Opener",
+        "Cursed Key",
+        "Bag of Marbles",
+        "Girya",
+        "Mutagenic Strength",
+        "Slaver's Collar",
+        "Captain's Wheel",
+        "Meal Ticket"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "seed": "12D6KIF85Q0H6",
+      "floor": 51,
+      "score": 788,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Spike Slime (L)"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Pure Water",
+        "Eternal Feather",
+        "Shovel",
+        "Regal Pillow",
+        "Unceasing Top",
+        "Sozu",
+        "Membership Card",
+        "Ink Bottle",
+        "War Paint",
+        "Wing Boots",
+        "Empty Cage",
+        "Akabeko",
+        "Pear",
+        "Vajra"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "seed": "X9AGXLEB25NA",
+      "floor": 51,
+      "score": 732,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Lagavulin Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Dream Catcher",
+        "Horn Cleat",
+        "Strawberry",
+        "Centennial Puzzle",
+        "Philosopher's Stone",
+        "Lizard Tail",
+        "Violet Lotus",
+        "Red Mask"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "seed": "AZLFY62EEAPZ",
+      "floor": 51,
+      "score": 773,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Pure Water",
+        "Odd Mushroom",
+        "Bag of Preparation",
+        "Blood Vial",
+        "Snecko Eye",
+        "Shuriken",
+        "Horn Cleat",
+        "Meat on the Bone",
+        "Calipers",
+        "Sozu"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "seed": "X6XMD8GMKIP3",
+      "floor": 51,
+      "score": 711,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Vajra",
+        "Bloody Idol",
+        "Gremlin Horn",
+        "Anchor",
+        "Letter Opener",
+        "Ectoplasm",
+        "Whetstone",
+        "Meal Ticket",
+        "Slaver's Collar",
+        "Old Coin"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "seed": "E4I6ZFN0RNLZ",
+      "floor": 51,
+      "score": 711,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Slime Boss"
+      ],
+      "elites": [
+        "Lagavulin Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Preserved Insect",
+        "Duality",
+        "Membership Card",
+        "Philosopher's Stone",
+        "Lantern",
+        "Mercury Hourglass",
+        "Damaru",
+        "Cursed Key",
+        "Bag of Marbles",
+        "Meal Ticket"
+      ],
+      "date": "2026-12-19"
     }
   ],
   "stats": {
-    "total_runs": 12946,
+    "total_runs": 12952,
     "by_strategy": {
       "OBSERVANT_HEARTSLAYER": {
-        "runs": 5587,
-        "wins": 1605,
-        "win_rate": 28.7,
+        "runs": 5593,
+        "wins": 1611,
+        "win_rate": 28.8,
         "avg_floor": 43.1,
-        "avg_score": 513.5
+        "avg_score": 513.8
       },
       "REQUESTED_STRIKE": {
         "runs": 437,
