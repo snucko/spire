@@ -332140,17 +332140,297 @@
         "Meal Ticket"
       ],
       "date": "2026-12-29"
+    },
+    {
+      "seed": "4LFPMPF7P0HR",
+      "floor": 56,
+      "score": 1223,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Lagavulin"
+      ],
+      "relics": [
+        "Holy Water",
+        "Bronze Scales",
+        "Question Card",
+        "Toxic Egg",
+        "Membership Card",
+        "Toy Ornithopter",
+        "Slaver's Collar",
+        "Shovel",
+        "Molten Egg",
+        "Damaru",
+        "Strawberry",
+        "Frozen Egg",
+        "Horn Cleat",
+        "Ink Bottle",
+        "Vajra"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "RWB9ZDBEUEC7",
+      "floor": 41,
+      "score": 469,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Writhing Mass",
+      "won": false,
+      "bosses": [
+        "Spike Slime (L)"
+      ],
+      "elites": [
+        "Giant Head Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Golden Idol",
+        "Bottled Lightning",
+        "Membership Card",
+        "Ectoplasm",
+        "Damaru",
+        "Art of War",
+        "Smiling Mask",
+        "Empty Cage",
+        "Old Coin"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "4BJQNGJ88GCI",
+      "floor": 51,
+      "score": 653,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Sentry Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Golden Idol",
+        "Ceramic Fish",
+        "White Beast Statue",
+        "Violet Lotus",
+        "Meal Ticket",
+        "Akabeko",
+        "Cursed Key",
+        "Anchor",
+        "Pen Nib"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "11XG32FQ8C09G",
+      "floor": 51,
+      "score": 773,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Snecko Eye",
+        "Mango",
+        "Omamori",
+        "Mummified Hand",
+        "Incense Burner",
+        "Cursed Key",
+        "Strawberry",
+        "Ornamental Fan",
+        "Shuriken",
+        "Singing Bowl",
+        "Philosopher's Stone",
+        "Turnip",
+        "Blood Vial",
+        "Pear"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "UPM5TC33XZN5",
+      "floor": 12,
+      "score": 74,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Lagavulin",
+      "won": false,
+      "bosses": [
+        "Elites:  Relics: Pure Water"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Golden Idol",
+        "Centennial Puzzle"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "1MZD56JL3R70",
+      "floor": 51,
+      "score": 719,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Hexaghost"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "The Boot",
+        "Art of War",
+        "Regal Pillow",
+        "Lantern",
+        "Gremlin Horn",
+        "Runic Pyramid",
+        "Tungsten Rod",
+        "Ancient Tea Set",
+        "Happy Flower",
+        "Cursed Key"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "10YLRP2M1LUQ2",
+      "floor": 51,
+      "score": 737,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": null,
+      "won": true,
+      "bosses": [
+        "Spike Slime (L)"
+      ],
+      "elites": [
+        "Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Neow's Lament",
+        "White Beast Statue",
+        "Sundial",
+        "Cursed Key",
+        "Preserved Insect",
+        "Art of War",
+        "Pear",
+        "Sozu",
+        "Centennial Puzzle",
+        "Captain's Wheel",
+        "Girya"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "H9333L7ASWX",
+      "floor": 23,
+      "score": 249,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Mad Gremlin",
+      "won": false,
+      "bosses": [
+        "The Guardian Elites: Sentry"
+      ],
+      "elites": [
+        "Sentry"
+      ],
+      "relics": [
+        "Pure Water",
+        "Neow's Lament",
+        "Meal Ticket",
+        "Frozen Egg",
+        "Whetstone",
+        "Darkstone Periapt",
+        "Philosopher's Stone"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "WASGEK4MRA0D",
+      "floor": 50,
+      "score": 479,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Deca",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Slaver Relics: Pure Water"
+      ],
+      "relics": [
+        "Pure Water",
+        "Golden Idol",
+        "Whetstone",
+        "Sundial",
+        "Sozu",
+        "Warped Tongs",
+        "Damaru",
+        "Toy Ornithopter",
+        "The Courier",
+        "Philosopher's Stone",
+        "Tungsten Rod",
+        "Strawberry",
+        "Prayer Wheel"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "seed": "DY2IBZJ22BXM",
+      "floor": 55,
+      "score": 641,
+      "strategy": "OBSERVANT_HEARTSLAYER",
+      "died_to": "Corrupt Heart",
+      "won": false,
+      "bosses": [
+        "The Guardian"
+      ],
+      "elites": [
+        "Gremlin Nob"
+      ],
+      "relics": [
+        "Pure Water",
+        "Omamori",
+        "Tiny Chest",
+        "Akabeko",
+        "Strawberry",
+        "Violet Lotus",
+        "Red Mask",
+        "Bottled Lightning",
+        "Wing Boots",
+        "Lizard Tail",
+        "Bag of Marbles",
+        "Cursed Key",
+        "Peace Pipe",
+        "Kunai",
+        "Whetstone"
+      ],
+      "date": "2026-12-29"
     }
   ],
   "stats": {
-    "total_runs": 13567,
+    "total_runs": 13577,
     "by_strategy": {
       "OBSERVANT_HEARTSLAYER": {
-        "runs": 6208,
-        "wins": 1809,
-        "win_rate": 29.1,
+        "runs": 6218,
+        "wins": 1814,
+        "win_rate": 29.2,
         "avg_floor": 43.1,
-        "avg_score": 514.8
+        "avg_score": 515.0
       },
       "REQUESTED_STRIKE": {
         "runs": 437,
